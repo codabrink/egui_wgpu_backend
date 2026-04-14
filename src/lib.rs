@@ -829,8 +829,8 @@ fn create_texture_and_bind_group(
 
     let sampler = device.create_sampler(&wgpu::SamplerDescriptor {
         label: Some(format!("{}_sampler", label_base).as_str()),
-        mag_filter: wgpu::FilterMode::Linear,
-        min_filter: wgpu::FilterMode::Linear,
+        mag_filter: wgpu::FilterMode::Nearest,
+        min_filter: wgpu::FilterMode::Nearest,
         ..Default::default()
     });
 
